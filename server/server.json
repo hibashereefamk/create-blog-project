@@ -1,0 +1,39 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Why I Write at Midnight",
+      "content": "There's something magical about the quiet hum of midnight. While the world sleeps, my mind races with thoughts, stories, and wild ideas that demand to be written. This blog explores how night inspires creativity and why I choose to type under the stars instead of the sun."
+    },
+    {
+      "id": "2",
+      "title": "The Sound of Rain and Writing",
+      "content": "Rain taps against my window like an old friend reminding me to slow down. With every drop, the world softens, and my thoughts become clearer. This blog dives into how rainy days fuel my creativity and the strange calm that comes with grey skies and a blank page."
+    },
+    {
+      "id": "3",
+      "title": "React Hooks Are Magic",
+      "content": "useState and useEffect walked into my project and made everything dynamic. I still don't know how useEffect really works, but hey, it works!"
+    },
+    {
+      "id": "4",
+      "title": "Debugging at 2AM",
+      "content": "That moment when one missing bracket kept me awake for 3 hours... but finding it felt better than hitting a six on the last ball."
+    },
+    {
+      "id": "65b1",
+      "title": "AWERTYUI",
+      "content": "WERTYUI"
+    },
+    {
+      "id": "38b6",
+      "title": "jbbmbn",
+      "content": "hgjbmn"
+    },
+    {
+      "id": "6901",
+      "title": "thtrhtfrj",
+      "content": "trhrtfjnyjyt"
+    }
+  ]
+}
